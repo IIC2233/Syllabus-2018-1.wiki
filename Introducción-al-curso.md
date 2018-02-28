@@ -21,7 +21,7 @@ Los ayudantes se dividen en dos grupos:
 - **Docencia:** Se preocupan de revisar las evaluaciones escritas y las actividades del curso, de las ayudantías y del material de apoyo extra al material de clases.
 - **Tareas:** Se preocupan de crear y revisar las tareas del curso.
 
-Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Andrés Fernandez ([@andresfdezc](https://github.com/andresfdezc)) y Joaquin Tagle ([@jtagle2](https://github.com/jtagle2)), mientras que para el área de tareas son Stephanie Chau ([@stephichau](https://github.com/stephichau)) y Fernando Pieressa ([@FernandoPieressa](https://github.com/FernandoPieressa) ). En ambas áreas cada encargado tiene las mismas responsabilidades.
+Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Joaquín Tagle ([@jtagle2](https://github.com/jtagle2)) y Benjamín Cárcamo ([@fringlesinthestreet](https://github.com/fringlesinthestreet)), mientras que para el área de tareas son Fernando Pieressa ([@FernandoPieressa](https://github.com/FernandoPieressa)) y Hernán Valdivieso ([@hernan4444](https://github.com/hernan4444)). En ambas áreas cada encargado tiene las mismas responsabilidades.
 
 Además existen un coordinador general, Florencia Barrios ([@flobarrios](https://github.com/flobarrios)), que se encarga de coordinar las dos áreas junto a los profesores.
 

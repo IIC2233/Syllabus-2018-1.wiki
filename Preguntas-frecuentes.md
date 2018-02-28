@@ -64,4 +64,4 @@ Debes mandar a recorregir en el plazo dado para ello.
 
 * **Mi caso no aparece descrito acá**
 
-Envía tu duda a través del [formulario de contacto](https://iic2233.github.io/contacto/).
+Puedes escribirnos a [ayudantesiic2233@gmail.com](mailto:ayudantesiic2233@gmail.com).
