@@ -1,0 +1,1 @@
+Si descubriste un error/typo en la guía o un método de instalación ya no funciona, abre una [issue](../issues). Nos preocupamos de tener la guía constantemente actualizada :grin:
