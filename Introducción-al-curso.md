@@ -33,7 +33,7 @@ Antes de cada clase se publicará una lista de alumnos con puestos designados y 
 
 Durante la clase se pasará asistencia. Cada alumno es responsable de verificar que su asistencia esté ingresada antes de retirarse de la sala, **no se recibirán reclamos posteriores**.
 
-Cada grupo deberá entregar su trabajo antes de la hora indicada, que generalmente es 16:55.
+Cada grupo deberá entregar su trabajo antes de la hora indicada, que generalmente es 16:20.
 
 ### Modalidad de entrega de actividades y tareas
 
