@@ -37,7 +37,7 @@ sudo apt-get install git
 sudo pacman -S git
 ```
 
-### Mac OSX
+### macOS
 
 Viene instalado por defecto :grin:
 
@@ -90,7 +90,7 @@ sudo pip3 install --upgrade numpy
 sudo pip3 install --upgrade matplotlib
 ```
 
-### Mac OSX
+### macOS
 
 Para instalar Python, podemos usar **preferentemente** Homebrew:
 
@@ -134,7 +134,7 @@ sudo apt-get install python3-pyqt5
 sudo pacman -S python-pyqt5
 ```
 
-## Mac OSX
+## macOS
 
 Brew nos dará una mano (el archivo es pesado y toma un tiempo en instalarse):
 
