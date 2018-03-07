@@ -20,7 +20,7 @@ Si, pero debes avisar a algún ayudante. Si estás con pareja también deberá c
 
 * **Mi computador se murió y llevará un par de semanas arreglarlo, ¿Qué hago?**
 
-Debes completar el [formulario de contacto](https://iic2233.github.io/contacto/). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
+Debes enviar un correo a [ayudantesiic2233@gmail.com](mailto:ayudantesiic2233@gmail.com). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
 
 * **Se me olvidó traer mi computador, ¿Puedo trabajar con algún compañero en la actividad?**
 
