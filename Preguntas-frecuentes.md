@@ -29,7 +29,7 @@ No, a menos que **el profesor de la sección lo autorice explícitamente**. Es t
 
 * **Se cortó el internet en la sala justo cuando estaba subiendo la actividad, ¿La puedo mandar por mail?**
 
-No, pues deberías empezar a intentar subir la actividad a las 16:50. Sólo si el problema es generalizado se atrasará la hora límite de entrega.
+No, pues deberías empezar a intentar subir la actividad a las 16:20. Sólo si el problema es generalizado se atrasará la hora límite de entrega.
 
 
 * **No subí la actividad en la carpeta correcta, ¿Hay algo que pueda hacer para no tener un 1.0?**
